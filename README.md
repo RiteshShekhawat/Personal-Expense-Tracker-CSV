@@ -1,46 +1,37 @@
-# Personal Expense Tracker with CSV
+# Project 04 – Web Scraper for Headlines
 
-## Project Description
-The Personal Expense Tracker is a Python-based application that helps users record and manage their daily expenses. It stores expense records in a CSV file so that data remains saved even after the program is closed.
+## Description
+This project is a Python-based web scraper that extracts the latest technology headlines from Hacker News using Requests and BeautifulSoup.
 
 ## Features
-- Add new expenses with amount, category, description, and date.
-- View all recorded expenses.
-- Calculate total expenses.
-- Generate category-wise expense summaries.
-- Automatically save records in a CSV file.
-- Supports custom dates or automatically uses today's date.
-- Validates expense amounts and date formats.
+- Fetches headlines from Hacker News.
+- Extracts 30 technology headlines.
+- Displays headlines in the terminal.
+- Saves headlines into a text file.
+- Handles website and network errors.
+- Uses UTF-8 encoding for file storage.
 
 ## Technologies Used
 - Python
-- CSV File Handling
-- Date and Time Module
+- Requests
+- BeautifulSoup4
+
+## Installation
+
+Install the required libraries:
+
+```bash
+pip install requests beautifulsoup4
+```
 
 ## How to Run
-1. Download or clone this repository.
-2. Open the project folder in VS Code or Terminal.
-3. Run the following command:
 
 ```bash
 python3 main.py
 ```
 
-## Project Structure
-
-```text
-Project03_Personal_Expense_Tracker/
-│
-├── main.py
-├── expenses.csv
-└── README.md
-```
-
-## Data Storage
-All expense records are stored in `expenses.csv`. The file is automatically created when the first expense is added.
+## Output
+The extracted headlines are saved in `headlines.txt`.
 
 ## Author
 Pulkit Pal
-
-## Internship Project
-InternCircle - Python Internship
